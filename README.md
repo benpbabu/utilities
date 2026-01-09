@@ -2,6 +2,14 @@
 
 A Python package containing commonly utilized utility functions for various engineering tasks.
 
+## Installation
+
+To use this package, ensure the parent directory (`python_scripts`) is in your Python path, or install it in development mode:
+
+```bash
+pip install -e /path/to/python_scripts/utilities
+```
+
 ## Index
 
 - [Control Module](#control-module)
@@ -31,7 +39,7 @@ A stateful hysteresis implementation with type-safe direction modes for threshol
 
 **Usage Example:**
 ```python
-from control import Hysteresis, HysteresisMode
+from utilities.control import Hysteresis, HysteresisMode
 
 # Create hysteresis controller for temperature control
 thermostat = Hysteresis(
